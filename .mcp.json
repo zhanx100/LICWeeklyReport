@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "azure-devops": {
+      "type": "http",
+      "url": "https://mcp.dev.azure.com/aspentechnology",
+      "headers": {
+        "X-MCP-Toolsets": "wit,work"
+      },
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

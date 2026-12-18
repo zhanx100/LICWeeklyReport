@@ -1,8 +1,1 @@
-__pycache__/
-*.py[cod]
 *.html
-*.exe
-.mcp.json
-build/
-dist/
-*.spec
